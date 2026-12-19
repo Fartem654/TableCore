@@ -1,0 +1,1129 @@
+desc: (none)
+cmd: ./benchmark
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=1963446
+mem_heap_B=81944
+mem_heap_extra_B=48
+mem_stacks_B=0
+heap_tree=detailed
+n5: 81944 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 73728 0x4906B8D: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+  n1: 73728 0x4005E0D: call_init (dl-init.c:74)
+   n1: 73728 0x4005E0D: call_init (dl-init.c:26)
+    n1: 73728 0x4005EDB: _dl_init (dl-init.c:121)
+     n0: 73728 0x401D36F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+ n1: 4096 0x4B679B2: _IO_file_doallocate (filedoalloc.c:101)
+  n1: 4096 0x4B76708: _IO_doallocbuf (genops.c:373)
+   n1: 4096 0x4B76708: _IO_doallocbuf (genops.c:368)
+    n1: 4096 0x4B744F5: _IO_file_underflow@@GLIBC_2.2.5 (fileops.c:489)
+     n1: 4096 0x4B767AA: _IO_default_uflow (genops.c:388)
+      n1: 4096 0x4B694C9: _IO_getline_info (iogetline.c:60)
+       n1: 4096 0x4B7338C: fgets_unlocked (iofgets_u.c:52)
+        n1: 4096 0x4B2602F: read_alias_file (localealias.c:254)
+         n1: 4096 0x4B265F3: _nl_expand_alias (localealias.c:194)
+          n1: 4096 0x4B1F4F8: _nl_find_locale (findlocale.c:158)
+           n1: 4096 0x4B21CA1: setlocale (setlocale.c:337)
+            n0: 4096 0x1091E1: main (TableCore.cpp:31)
+ n1: 2048 0x4B262E2: read_alias_file (localealias.c:329)
+  n1: 2048 0x4B265F3: _nl_expand_alias (localealias.c:194)
+   n1: 2048 0x4B1F4F8: _nl_find_locale (findlocale.c:158)
+    n1: 2048 0x4B21CA1: setlocale (setlocale.c:337)
+     n0: 2048 0x1091E1: main (TableCore.cpp:31)
+ n1: 1600 0x4B263F4: extend_alias_table (localealias.c:397)
+  n1: 1600 0x4B263F4: read_alias_file (localealias.c:309)
+   n1: 1600 0x4B265F3: _nl_expand_alias (localealias.c:194)
+    n1: 1600 0x4B1F4F8: _nl_find_locale (findlocale.c:158)
+     n1: 1600 0x4B21CA1: setlocale (setlocale.c:337)
+      n0: 1600 0x1091E1: main (TableCore.cpp:31)
+ n0: 472 in 1 place, below massif's threshold (1.00%)
+#-----------
+snapshot=2
+#-----------
+time=47851655
+mem_heap_B=1189370
+mem_heap_extra_B=3006
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=3
+#-----------
+time=95444608
+mem_heap_B=2172730
+mem_heap_extra_B=3086
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=134221626
+mem_heap_B=3090522
+mem_heap_extra_B=3158
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=5
+#-----------
+time=182951346
+mem_heap_B=4073882
+mem_heap_extra_B=3238
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=6
+#-----------
+time=222323907
+mem_heap_B=4991674
+mem_heap_extra_B=3310
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=261650390
+mem_heap_B=5778362
+mem_heap_extra_B=3374
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=306071889
+mem_heap_B=6794490
+mem_heap_extra_B=3454
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=9
+#-----------
+time=361152746
+mem_heap_B=7876186
+mem_heap_extra_B=3542
+mem_stacks_B=0
+heap_tree=detailed
+n3: 7876186 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 7178528 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 7178528 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 7178528 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n1: 7178528 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 7178528 0x1095A6: main (TableCore.cpp:84)
+ n1: 524416 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 524416 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 524416 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n1: 524416 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 524416 0x1095A6: main (TableCore.cpp:84)
+ n0: 173242 in 15 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=10
+#-----------
+time=391202829
+mem_heap_B=8466202
+mem_heap_extra_B=3590
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=11
+#-----------
+time=452038107
+mem_heap_B=9783514
+mem_heap_extra_B=3702
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=12
+#-----------
+time=488025633
+mem_heap_B=10471866
+mem_heap_extra_B=3758
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=13
+#-----------
+time=534597457
+mem_heap_B=11487994
+mem_heap_extra_B=3838
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=14
+#-----------
+time=576258135
+mem_heap_B=12274682
+mem_heap_extra_B=3902
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=15
+#-----------
+time=618334800
+mem_heap_B=13192474
+mem_heap_extra_B=3974
+mem_stacks_B=0
+heap_tree=detailed
+n3: 13192474 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 12095328 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 12095328 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 12095328 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n1: 12095328 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 12095328 0x1095A6: main (TableCore.cpp:84)
+ n1: 917728 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 917728 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 917728 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n1: 917728 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+ n0: 179418 in 15 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=16
+#-----------
+time=668886076
+mem_heap_B=13362618
+mem_heap_extra_B=4014
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=17
+#-----------
+time=702653064
+mem_heap_B=13530874
+mem_heap_extra_B=4094
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=18
+#-----------
+time=744762322
+mem_heap_B=13621178
+mem_heap_extra_B=4142
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=19
+#-----------
+time=799633228
+mem_heap_B=13908122
+mem_heap_extra_B=4198
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=20
+#-----------
+time=839314216
+mem_heap_B=13953274
+mem_heap_extra_B=4222
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=21
+#-----------
+time=887940450
+mem_heap_B=13998426
+mem_heap_extra_B=4246
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=22
+#-----------
+time=943760626
+mem_heap_B=14043578
+mem_heap_extra_B=4270
+mem_stacks_B=0
+heap_tree=detailed
+n6: 14043578 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 12193664 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 12193664 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 12193664 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n2: 12193664 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 12095328 0x1095A6: main (TableCore.cpp:84)
+     n0: 98336 in 1 place, below massif's threshold (1.00%)
+ n1: 1048832 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 1048832 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 1048832 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n2: 1048832 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+     n0: 131104 in 1 place, below massif's threshold (1.00%)
+ n1: 262400 0x10D041: memAlloc (PoolAlloc.h:77)
+  n1: 262400 0x10D041: allocate (PoolAlloc.h:21)
+   n2: 262400 0x10D041: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:612)
+    n0: 164000 0x1099CE: main (TableCore.cpp:133)
+    n0: 98400 in 2 places, all below massif's threshold (1.00%)
+ n1: 204960 0x10B2A7: memAlloc (PoolAlloc.h:77)
+  n1: 204960 0x10B2A7: allocate (PoolAlloc.h:21)
+   n2: 204960 0x10B2A7: Spreadsheet::set_range_style(unsigned int, unsigned int, unsigned int, unsigned int, CellStyle const&) (Spreadsheet.cpp:237)
+    n0: 163968 0x109786: main (TableCore.cpp:99)
+    n0: 40992 in 1 place, below massif's threshold (1.00%)
+ n0: 191674 in 14 places, all below massif's threshold (1.00%)
+ n1: 142048 0x10AC65: memAlloc (PoolAlloc.h:77)
+  n1: 142048 0x10AC65: allocate (PoolAlloc.h:21)
+   n1: 142048 0x10AC65: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:116)
+    n1: 142048 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 142048 in 2 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=23
+#-----------
+time=971774455
+mem_heap_B=14082554
+mem_heap_extra_B=4286
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=24
+#-----------
+time=1004821201
+mem_heap_B=14088730
+mem_heap_extra_B=4294
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=25
+#-----------
+time=1040499604
+mem_heap_B=14127706
+mem_heap_extra_B=4310
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=26
+#-----------
+time=1074827961
+mem_heap_B=14363322
+mem_heap_extra_B=4334
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=27
+#-----------
+time=1115021834
+mem_heap_B=14402298
+mem_heap_extra_B=4350
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=28
+#-----------
+time=1154814617
+mem_heap_B=14408474
+mem_heap_extra_B=4358
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=29
+#-----------
+time=1198443079
+mem_heap_B=14447450
+mem_heap_extra_B=4374
+mem_stacks_B=0
+heap_tree=detailed
+n6: 14447450 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 12292000 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 12292000 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 12292000 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n2: 12292000 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 12095328 0x1095A6: main (TableCore.cpp:84)
+     n0: 196672 0x1099AB: main (TableCore.cpp:129)
+ n1: 1179936 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 1179936 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 1179936 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n2: 1179936 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+     n0: 262208 0x1099AB: main (TableCore.cpp:129)
+ n1: 328000 0x10D041: memAlloc (PoolAlloc.h:77)
+  n1: 328000 0x10D041: allocate (PoolAlloc.h:21)
+   n2: 328000 0x10D041: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:612)
+    n0: 229600 0x1099CE: main (TableCore.cpp:133)
+    n0: 98400 in 2 places, all below massif's threshold (1.00%)
+ n0: 257274 in 15 places, all below massif's threshold (1.00%)
+ n1: 204960 0x10B2A7: memAlloc (PoolAlloc.h:77)
+  n1: 204960 0x10B2A7: allocate (PoolAlloc.h:21)
+   n2: 204960 0x10B2A7: Spreadsheet::set_range_style(unsigned int, unsigned int, unsigned int, unsigned int, CellStyle const&) (Spreadsheet.cpp:237)
+    n0: 163968 0x109786: main (TableCore.cpp:99)
+    n0: 40992 in 1 place, below massif's threshold (1.00%)
+ n1: 185280 0x10AC65: memAlloc (PoolAlloc.h:77)
+  n1: 185280 0x10AC65: allocate (PoolAlloc.h:21)
+   n1: 185280 0x10AC65: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:116)
+    n2: 185280 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 172928 0x1099AB: main (TableCore.cpp:129)
+     n0: 12352 in 1 place, below massif's threshold (1.00%)
+#-----------
+snapshot=30
+#-----------
+time=1243846999
+mem_heap_B=14480250
+mem_heap_extra_B=4382
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=31
+#-----------
+time=1301786091
+mem_heap_B=14492602
+mem_heap_extra_B=4398
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=32
+#-----------
+time=1358658596
+mem_heap_B=14531578
+mem_heap_extra_B=4414
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=33
+#-----------
+time=1414949181
+mem_heap_B=14537754
+mem_heap_extra_B=4422
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=34
+#-----------
+time=1446197729
+mem_heap_B=14570554
+mem_heap_extra_B=4430
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=35
+#-----------
+time=1478222213
+mem_heap_B=14576730
+mem_heap_extra_B=4438
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=36
+#-----------
+time=1510789049
+mem_heap_B=14806170
+mem_heap_extra_B=4454
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=37
+#-----------
+time=1549836593
+mem_heap_B=14812346
+mem_heap_extra_B=4462
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=38
+#-----------
+time=1622243739
+mem_heap_B=14851322
+mem_heap_extra_B=4478
+mem_stacks_B=0
+heap_tree=detailed
+n6: 14851322 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 12390336 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 12390336 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 12390336 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n2: 12390336 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 12095328 0x1095A6: main (TableCore.cpp:84)
+     n0: 295008 0x1099AB: main (TableCore.cpp:129)
+ n1: 1179936 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 1179936 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 1179936 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n2: 1179936 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+     n0: 262208 0x1099AB: main (TableCore.cpp:129)
+ n1: 426400 0x10D041: memAlloc (PoolAlloc.h:77)
+  n1: 426400 0x10D041: allocate (PoolAlloc.h:21)
+   n2: 426400 0x10D041: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:612)
+    n0: 295200 0x1099CE: main (TableCore.cpp:133)
+    n0: 131200 in 2 places, all below massif's threshold (1.00%)
+ n0: 421178 in 16 places, all below massif's threshold (1.00%)
+ n1: 228512 0x10AC65: memAlloc (PoolAlloc.h:77)
+  n1: 228512 0x10AC65: allocate (PoolAlloc.h:21)
+   n1: 228512 0x10AC65: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:116)
+    n2: 228512 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 216160 0x1099AB: main (TableCore.cpp:129)
+     n0: 12352 in 1 place, below massif's threshold (1.00%)
+ n1: 204960 0x10B2A7: memAlloc (PoolAlloc.h:77)
+  n1: 204960 0x10B2A7: allocate (PoolAlloc.h:21)
+   n2: 204960 0x10B2A7: Spreadsheet::set_range_style(unsigned int, unsigned int, unsigned int, unsigned int, CellStyle const&) (Spreadsheet.cpp:237)
+    n0: 163968 0x109786: main (TableCore.cpp:99)
+    n0: 40992 in 1 place, below massif's threshold (1.00%)
+#-----------
+snapshot=39
+#-----------
+time=1683943911
+mem_heap_B=14884122
+mem_heap_extra_B=4486
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=40
+#-----------
+time=1700419284
+mem_heap_B=14890298
+mem_heap_extra_B=4494
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=41
+#-----------
+time=1783547750
+mem_heap_B=14896474
+mem_heap_extra_B=4502
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=42
+#-----------
+time=1819393747
+mem_heap_B=14929274
+mem_heap_extra_B=4510
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=43
+#-----------
+time=1874940500
+mem_heap_B=14935450
+mem_heap_extra_B=4518
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=44
+#-----------
+time=1959719600
+mem_heap_B=14968250
+mem_heap_extra_B=4526
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=45
+#-----------
+time=1968599873
+mem_heap_B=14974426
+mem_heap_extra_B=4534
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=46
+#-----------
+time=2031681269
+mem_heap_B=15072762
+mem_heap_extra_B=4542
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=47
+#-----------
+time=2069211337
+mem_heap_B=15078938
+mem_heap_extra_B=4550
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=48
+#-----------
+time=2106545020
+mem_heap_B=15242842
+mem_heap_extra_B=4566
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=49
+#-----------
+time=2172187041
+mem_heap_B=15249018
+mem_heap_extra_B=4574
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=50
+#-----------
+time=2261898310
+mem_heap_B=15281818
+mem_heap_extra_B=4582
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=51
+#-----------
+time=2285389936
+mem_heap_B=15287994
+mem_heap_extra_B=4590
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=52
+#-----------
+time=2419674503
+mem_heap_B=15294170
+mem_heap_extra_B=4598
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=53
+#-----------
+time=2550813101
+mem_heap_B=15333146
+mem_heap_extra_B=4614
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=54
+#-----------
+time=2603398803
+mem_heap_B=15365946
+mem_heap_extra_B=4622
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=55
+#-----------
+time=2661924672
+mem_heap_B=15365946
+mem_heap_extra_B=4622
+mem_stacks_B=0
+heap_tree=peak
+n7: 15365946 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 12488672 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 12488672 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 12488672 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n2: 12488672 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 12095328 0x1095A6: main (TableCore.cpp:84)
+     n0: 393344 0x1099AB: main (TableCore.cpp:129)
+ n1: 1311040 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 1311040 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 1311040 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n2: 1311040 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+     n0: 393312 0x1099AB: main (TableCore.cpp:129)
+ n1: 492000 0x10D041: memAlloc (PoolAlloc.h:77)
+  n1: 492000 0x10D041: allocate (PoolAlloc.h:21)
+   n2: 492000 0x10D041: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:612)
+    n0: 360800 0x1099CE: main (TableCore.cpp:133)
+    n0: 131200 in 2 places, all below massif's threshold (1.00%)
+ n0: 388378 in 15 places, all below massif's threshold (1.00%)
+ n1: 284096 0x10AC65: memAlloc (PoolAlloc.h:77)
+  n1: 284096 0x10AC65: allocate (PoolAlloc.h:21)
+   n1: 284096 0x10AC65: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:116)
+    n2: 284096 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 271744 0x1099AB: main (TableCore.cpp:129)
+     n0: 12352 in 1 place, below massif's threshold (1.00%)
+ n1: 204960 0x10B2A7: memAlloc (PoolAlloc.h:77)
+  n1: 204960 0x10B2A7: allocate (PoolAlloc.h:21)
+   n2: 204960 0x10B2A7: Spreadsheet::set_range_style(unsigned int, unsigned int, unsigned int, unsigned int, CellStyle const&) (Spreadsheet.cpp:237)
+    n0: 163968 0x109786: main (TableCore.cpp:99)
+    n0: 40992 in 1 place, below massif's threshold (1.00%)
+ n1: 196800 0x10D42E: memAlloc (PoolAlloc.h:77)
+  n1: 196800 0x10D42E: allocate (PoolAlloc.h:21)
+   n1: 196800 0x10D42E: operator() (Spreadsheet.cpp:542)
+    n1: 196800 0x10D42E: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:555)
+     n0: 196800 0x1099CE: main (TableCore.cpp:133)
+#-----------
+snapshot=56
+#-----------
+time=2671402895
+mem_heap_B=15070938
+mem_heap_extra_B=4598
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=57
+#-----------
+time=2680751022
+mem_heap_B=14874266
+mem_heap_extra_B=4582
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=58
+#-----------
+time=2689968669
+mem_heap_B=14677594
+mem_heap_extra_B=4566
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=59
+#-----------
+time=2699047663
+mem_heap_B=14480922
+mem_heap_extra_B=4550
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=60
+#-----------
+time=2707993301
+mem_heap_B=14284250
+mem_heap_extra_B=4534
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=61
+#-----------
+time=2721157720
+mem_heap_B=13989242
+mem_heap_extra_B=4510
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=62
+#-----------
+time=2734019774
+mem_heap_B=13694234
+mem_heap_extra_B=4486
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=63
+#-----------
+time=2746577322
+mem_heap_B=13399226
+mem_heap_extra_B=4462
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=64
+#-----------
+time=2758822156
+mem_heap_B=13104218
+mem_heap_extra_B=4438
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=65
+#-----------
+time=2770758264
+mem_heap_B=12809210
+mem_heap_extra_B=4414
+mem_stacks_B=0
+heap_tree=detailed
+n8: 12809210 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 9931936 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 9931936 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 9931936 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n2: 9931936 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 9538592 0x1095A6: main (TableCore.cpp:84)
+     n0: 393344 0x1099AB: main (TableCore.cpp:129)
+ n1: 1311040 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 1311040 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 1311040 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n2: 1311040 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+     n0: 393312 0x1099AB: main (TableCore.cpp:129)
+ n1: 492000 0x10D041: memAlloc (PoolAlloc.h:77)
+  n1: 492000 0x10D041: allocate (PoolAlloc.h:21)
+   n2: 492000 0x10D041: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:612)
+    n0: 360800 0x1099CE: main (TableCore.cpp:133)
+    n0: 131200 in 2 places, all below massif's threshold (1.00%)
+ n1: 284096 0x10AC65: memAlloc (PoolAlloc.h:77)
+  n1: 284096 0x10AC65: allocate (PoolAlloc.h:21)
+   n1: 284096 0x10AC65: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:116)
+    n2: 284096 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 271744 0x1099AB: main (TableCore.cpp:129)
+     n0: 12352 in 1 place, below massif's threshold (1.00%)
+ n0: 257274 in 14 places, all below massif's threshold (1.00%)
+ n1: 204960 0x10B2A7: memAlloc (PoolAlloc.h:77)
+  n1: 204960 0x10B2A7: allocate (PoolAlloc.h:21)
+   n2: 204960 0x10B2A7: Spreadsheet::set_range_style(unsigned int, unsigned int, unsigned int, unsigned int, CellStyle const&) (Spreadsheet.cpp:237)
+    n0: 163968 0x109786: main (TableCore.cpp:99)
+    n0: 40992 in 1 place, below massif's threshold (1.00%)
+ n1: 196800 0x10D42E: memAlloc (PoolAlloc.h:77)
+  n1: 196800 0x10D42E: allocate (PoolAlloc.h:21)
+   n1: 196800 0x10D42E: operator() (Spreadsheet.cpp:542)
+    n1: 196800 0x10D42E: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:555)
+     n0: 196800 0x1099CE: main (TableCore.cpp:133)
+ n1: 131104 0x10AB39: memAlloc (PoolAlloc.h:77)
+  n1: 131104 0x10AB39: allocate (PoolAlloc.h:21)
+   n1: 131104 0x10AB39: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:82)
+    n1: 131104 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 131104 0x1099AB: main (TableCore.cpp:129)
+#-----------
+snapshot=66
+#-----------
+time=2782395347
+mem_heap_B=12514202
+mem_heap_extra_B=4390
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=67
+#-----------
+time=2793729312
+mem_heap_B=12219194
+mem_heap_extra_B=4366
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=68
+#-----------
+time=2804759574
+mem_heap_B=11924186
+mem_heap_extra_B=4342
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=69
+#-----------
+time=2815491985
+mem_heap_B=11629178
+mem_heap_extra_B=4318
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=70
+#-----------
+time=3206131455
+mem_heap_B=11553370
+mem_heap_extra_B=4310
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=71
+#-----------
+time=3248689282
+mem_heap_B=11559546
+mem_heap_extra_B=4318
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=72
+#-----------
+time=3292788235
+mem_heap_B=11565722
+mem_heap_extra_B=4326
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=73
+#-----------
+time=3335029850
+mem_heap_B=11571898
+mem_heap_extra_B=4334
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=74
+#-----------
+time=3385746582
+mem_heap_B=11578074
+mem_heap_extra_B=4342
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=75
+#-----------
+time=3435761260
+mem_heap_B=11584250
+mem_heap_extra_B=4350
+mem_stacks_B=0
+heap_tree=detailed
+n8: 11584250 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 8751904 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 8751904 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 8751904 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n2: 8751904 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 8358560 0x1095A6: main (TableCore.cpp:84)
+     n0: 393344 0x1099AB: main (TableCore.cpp:129)
+ n1: 1311040 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 1311040 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 1311040 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n2: 1311040 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+     n0: 393312 0x1099AB: main (TableCore.cpp:129)
+ n1: 492000 0x10D041: memAlloc (PoolAlloc.h:77)
+  n1: 492000 0x10D041: allocate (PoolAlloc.h:21)
+   n2: 492000 0x10D041: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:612)
+    n0: 360800 0x1099CE: main (TableCore.cpp:133)
+    n0: 131200 in 2 places, all below massif's threshold (1.00%)
+ n1: 321152 0x10AC65: memAlloc (PoolAlloc.h:77)
+  n1: 321152 0x10AC65: allocate (PoolAlloc.h:21)
+   n1: 321152 0x10AC65: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:116)
+    n2: 321152 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 271744 0x1099AB: main (TableCore.cpp:129)
+     n0: 49408 in 2 places, all below massif's threshold (1.00%)
+ n0: 257274 in 14 places, all below massif's threshold (1.00%)
+ n1: 196800 0x10D42E: memAlloc (PoolAlloc.h:77)
+  n1: 196800 0x10D42E: allocate (PoolAlloc.h:21)
+   n1: 196800 0x10D42E: operator() (Spreadsheet.cpp:542)
+    n1: 196800 0x10D42E: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:555)
+     n0: 196800 0x1099CE: main (TableCore.cpp:133)
+ n1: 131104 0x10AB39: memAlloc (PoolAlloc.h:77)
+  n1: 131104 0x10AB39: allocate (PoolAlloc.h:21)
+   n1: 131104 0x10AB39: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:82)
+    n1: 131104 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 131104 0x1099AB: main (TableCore.cpp:129)
+ n1: 122976 0x10B2A7: memAlloc (PoolAlloc.h:77)
+  n1: 122976 0x10B2A7: allocate (PoolAlloc.h:21)
+   n1: 122976 0x10B2A7: Spreadsheet::set_range_style(unsigned int, unsigned int, unsigned int, unsigned int, CellStyle const&) (Spreadsheet.cpp:237)
+    n0: 122976 in 2 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=76
+#-----------
+time=3495209707
+mem_heap_B=11590426
+mem_heap_extra_B=4358
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=77
+#-----------
+time=3564496916
+mem_heap_B=11596602
+mem_heap_extra_B=4366
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=78
+#-----------
+time=3587663779
+mem_heap_B=11727706
+mem_heap_extra_B=4374
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=79
+#-----------
+time=3636534668
+mem_heap_B=11733882
+mem_heap_extra_B=4382
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=80
+#-----------
+time=3719173242
+mem_heap_B=11740058
+mem_heap_extra_B=4390
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=81
+#-----------
+time=3798406299
+mem_heap_B=11871162
+mem_heap_extra_B=4398
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=82
+#-----------
+time=3816508759
+mem_heap_B=11877338
+mem_heap_extra_B=4406
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=83
+#-----------
+time=3923826842
+mem_heap_B=11883514
+mem_heap_extra_B=4414
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=84
+#-----------
+time=4020660515
+mem_heap_B=12014618
+mem_heap_extra_B=4422
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=85
+#-----------
+time=4058253149
+mem_heap_B=12020794
+mem_heap_extra_B=4430
+mem_stacks_B=0
+heap_tree=detailed
+n8: 12020794 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 8751904 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 8751904 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 8751904 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n2: 8751904 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 8358560 0x1095A6: main (TableCore.cpp:84)
+     n0: 393344 0x1099AB: main (TableCore.cpp:129)
+ n1: 1311040 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 1311040 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 1311040 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n2: 1311040 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+     n0: 393312 0x1099AB: main (TableCore.cpp:129)
+ n1: 524416 0x10AB39: memAlloc (PoolAlloc.h:77)
+  n1: 524416 0x10AB39: allocate (PoolAlloc.h:21)
+   n1: 524416 0x10AB39: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:82)
+    n2: 524416 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 393312 0x109C44: main (TableCore.cpp:173)
+     n0: 131104 0x1099AB: main (TableCore.cpp:129)
+ n1: 492000 0x10D041: memAlloc (PoolAlloc.h:77)
+  n1: 492000 0x10D041: allocate (PoolAlloc.h:21)
+   n2: 492000 0x10D041: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:612)
+    n0: 360800 0x1099CE: main (TableCore.cpp:133)
+    n0: 131200 in 2 places, all below massif's threshold (1.00%)
+ n1: 364384 0x10AC65: memAlloc (PoolAlloc.h:77)
+  n1: 364384 0x10AC65: allocate (PoolAlloc.h:21)
+   n1: 364384 0x10AC65: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:116)
+    n2: 364384 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 271744 0x1099AB: main (TableCore.cpp:129)
+     n0: 92640 in 2 places, all below massif's threshold (1.00%)
+ n0: 257274 in 14 places, all below massif's threshold (1.00%)
+ n1: 196800 0x10D42E: memAlloc (PoolAlloc.h:77)
+  n1: 196800 0x10D42E: allocate (PoolAlloc.h:21)
+   n1: 196800 0x10D42E: operator() (Spreadsheet.cpp:542)
+    n1: 196800 0x10D42E: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:555)
+     n0: 196800 0x1099CE: main (TableCore.cpp:133)
+ n1: 122976 0x10B2A7: memAlloc (PoolAlloc.h:77)
+  n1: 122976 0x10B2A7: allocate (PoolAlloc.h:21)
+   n1: 122976 0x10B2A7: Spreadsheet::set_range_style(unsigned int, unsigned int, unsigned int, unsigned int, CellStyle const&) (Spreadsheet.cpp:237)
+    n0: 122976 in 2 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=86
+#-----------
+time=4193290706
+mem_heap_B=12026970
+mem_heap_extra_B=4438
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=87
+#-----------
+time=4249903741
+mem_heap_B=12158074
+mem_heap_extra_B=4446
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=88
+#-----------
+time=4396009559
+mem_heap_B=12164250
+mem_heap_extra_B=4454
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=89
+#-----------
+time=4484560722
+mem_heap_B=12295354
+mem_heap_extra_B=4462
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=90
+#-----------
+time=4638675481
+mem_heap_B=12301530
+mem_heap_extra_B=4470
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=91
+#-----------
+time=4719226366
+mem_heap_B=12432634
+mem_heap_extra_B=4478
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=92
+#-----------
+time=4962524118
+mem_heap_B=12563738
+mem_heap_extra_B=4486
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=93
+#-----------
+time=5048819185
+mem_heap_B=12569914
+mem_heap_extra_B=4494
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=94
+#-----------
+time=5210221474
+mem_heap_B=12701018
+mem_heap_extra_B=4502
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=95
+#-----------
+time=5456899591
+mem_heap_B=12832122
+mem_heap_extra_B=4510
+mem_stacks_B=0
+heap_tree=detailed
+n7: 12832122 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 8751904 0x10AE31: memAlloc (PoolAlloc.h:77)
+  n1: 8751904 0x10AE31: allocate (PoolAlloc.h:21)
+   n1: 8751904 0x10AE31: Spreadsheet::findOrCreateCell(Row*, unsigned short) (Spreadsheet.cpp:144)
+    n2: 8751904 0x10DA5D: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:172)
+     n0: 8358560 0x1095A6: main (TableCore.cpp:84)
+     n0: 393344 0x1099AB: main (TableCore.cpp:129)
+ n1: 1442144 0x10ABD2: memAlloc (PoolAlloc.h:77)
+  n1: 1442144 0x10ABD2: allocate (PoolAlloc.h:21)
+   n1: 1442144 0x10ABD2: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:104)
+    n3: 1442144 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 917728 0x1095A6: main (TableCore.cpp:84)
+     n0: 393312 0x1099AB: main (TableCore.cpp:129)
+     n0: 131104 0x109C44: main (TableCore.cpp:173)
+ n1: 1179936 0x10AB39: memAlloc (PoolAlloc.h:77)
+  n1: 1179936 0x10AB39: allocate (PoolAlloc.h:21)
+   n1: 1179936 0x10AB39: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:82)
+    n2: 1179936 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 1048832 0x109C44: main (TableCore.cpp:173)
+     n0: 131104 0x1099AB: main (TableCore.cpp:129)
+ n1: 492000 0x10D041: memAlloc (PoolAlloc.h:77)
+  n1: 492000 0x10D041: allocate (PoolAlloc.h:21)
+   n2: 492000 0x10D041: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:612)
+    n0: 360800 0x1099CE: main (TableCore.cpp:133)
+    n0: 131200 in 2 places, all below massif's threshold (1.00%)
+ n1: 389088 0x10AC65: memAlloc (PoolAlloc.h:77)
+  n1: 389088 0x10AC65: allocate (PoolAlloc.h:21)
+   n1: 389088 0x10AC65: Spreadsheet::findOrCreateRow(unsigned int) (Spreadsheet.cpp:116)
+    n2: 389088 0x10DA4F: Spreadsheet::set_value(unsigned int, unsigned int, CellValue const&) (Spreadsheet.cpp:171)
+     n0: 271744 0x1099AB: main (TableCore.cpp:129)
+     n0: 117344 in 2 places, all below massif's threshold (1.00%)
+ n0: 380250 in 15 places, all below massif's threshold (1.00%)
+ n1: 196800 0x10D42E: memAlloc (PoolAlloc.h:77)
+  n1: 196800 0x10D42E: allocate (PoolAlloc.h:21)
+   n1: 196800 0x10D42E: operator() (Spreadsheet.cpp:542)
+    n1: 196800 0x10D42E: Spreadsheet::setSize(SizeNode*&, SizeNode*&, unsigned int, unsigned short, unsigned short) (Spreadsheet.cpp:555)
+     n0: 196800 0x1099CE: main (TableCore.cpp:133)
+#-----------
+snapshot=96
+#-----------
+time=5640577668
+mem_heap_B=12838298
+mem_heap_extra_B=4518
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=97
+#-----------
+time=5702610516
+mem_heap_B=12969402
+mem_heap_extra_B=4526
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=98
+#-----------
+time=7340107974
+mem_heap_B=12969367
+mem_heap_extra_B=4505
+mem_stacks_B=0
+heap_tree=empty

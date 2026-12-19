@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TableCore/TableCore.vcxproj" Id="79165099-c9bc-4330-b5c2-7d6d63312cc6" />
+</Solution>
